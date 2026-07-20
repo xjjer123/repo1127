@@ -5,8 +5,7 @@ layout: post
 title: "我的第一篇博客"
 author: "张三"
 date: 2023-10-05
-categories: [技术]
-tags: [Markdown, YAML]
+
 ---
 
 # 欢迎来到我的博客
